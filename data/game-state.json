@@ -1,0 +1,681 @@
+{
+  "gameTitle": "ESCAPE ROOM",
+  "initialDurationMinutes": 60,
+  "timeRemaining": 3360,
+  "isRunning": false,
+  "penaltyMinutes": 2,
+  "sequentialOrder": false,
+  "digitCount": 4,
+  "isFinished": false,
+  "isVictory": false,
+  "codes": [
+    {
+      "id": "code_1",
+      "name": "Cryptex de l'Entrée",
+      "code": "1984",
+      "isVoiceOnly": false,
+      "rewardType": "both",
+      "rewardText": "Bravo ! Vous avez ouvert le cryptex. La clé en laiton déverrouille le tiroir du bureau.",
+      "rewardImage": "",
+      "isSolved": false,
+      "solvedAt": null,
+      "voiceMode": "none"
+    },
+    {
+      "id": "code_2",
+      "name": "Mot de passe Ordinateur",
+      "code": "4207",
+      "isVoiceOnly": false,
+      "rewardType": "text",
+      "rewardText": "Accès accordé au terminal. Le dossier secret indique : 'La voix ouvre ce que la clé ignore'.",
+      "rewardImage": "",
+      "isSolved": false,
+      "solvedAt": null,
+      "voiceMode": "none"
+    },
+    {
+      "id": "code_3",
+      "name": "Enigme Vocale Mystique",
+      "code": "eureka",
+      "isVoiceOnly": true,
+      "rewardType": "both",
+      "rewardText": "La reconnaissance vocale a capté votre mot de passe secret ! Le passage dérobé est ouvert.",
+      "rewardImage": "",
+      "isSolved": true,
+      "solvedAt": "15:29:17",
+      "voiceMode": "voice_only"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "1791638957365_j6ca",
+      "timestamp": "15:29:17",
+      "code": "🎤 eureka",
+      "isVoice": true,
+      "success": true,
+      "statusText": "Reconnaissance vocale réussie",
+      "name": "Enigme Vocale Mystique",
+      "rewardType": "both",
+      "rewardText": "La reconnaissance vocale a capté votre mot de passe secret ! Le passage dérobé est ouvert.",
+      "rewardImage": ""
+    },
+    {
+      "id": "1791638954205_nvag",
+      "timestamp": "15:29:14",
+      "code": "5698",
+      "success": false,
+      "statusText": "Code erroné (-2 min)",
+      "penaltyMinutes": 2
+    },
+    {
+      "id": "1791638951837_dvui",
+      "timestamp": "15:29:11",
+      "code": "1234",
+      "success": false,
+      "statusText": "Code erroné (-2 min)",
+      "penaltyMinutes": 2
+    }
+  ],
+  "logs": [
+    {
+      "id": "1791721413690_1yrd",
+      "timestamp": "14:23:33",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721413278_bviv",
+      "timestamp": "14:23:33",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721410784_5bnw",
+      "timestamp": "14:23:30",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721409491_kfuc",
+      "timestamp": "14:23:29",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721407765_7u55",
+      "timestamp": "14:23:27",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791721406104_pn1x",
+      "timestamp": "14:23:26",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721403629_tj4b",
+      "timestamp": "14:23:23",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721402580_d2dq",
+      "timestamp": "14:23:22",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721401546_0opj",
+      "timestamp": "14:23:21",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721397979_tibp",
+      "timestamp": "14:23:17",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721395277_265u",
+      "timestamp": "14:23:15",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721393358_le3j",
+      "timestamp": "14:23:13",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721390845_2z7x",
+      "timestamp": "14:23:10",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721390008_xbrp",
+      "timestamp": "14:23:10",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721387706_pogw",
+      "timestamp": "14:23:07",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791721384558_0v0e",
+      "timestamp": "14:23:04",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721384129_e43p",
+      "timestamp": "14:23:04",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721383288_g5ul",
+      "timestamp": "14:23:03",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721381802_to33",
+      "timestamp": "14:23:01",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721381189_h06g",
+      "timestamp": "14:23:01",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721378859_xvya",
+      "timestamp": "14:22:58",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721376981_pndn",
+      "timestamp": "14:22:56",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721375921_nt05",
+      "timestamp": "14:22:55",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721375302_ob2b",
+      "timestamp": "14:22:55",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721373591_onef",
+      "timestamp": "14:22:53",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721371402_cnbi",
+      "timestamp": "14:22:51",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721370373_exk7",
+      "timestamp": "14:22:50",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721363909_zz28",
+      "timestamp": "14:22:43",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721352985_pvml",
+      "timestamp": "14:22:32",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721335752_9r73",
+      "timestamp": "14:22:15",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721333448_qwlx",
+      "timestamp": "14:22:13",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721332408_8nmu",
+      "timestamp": "14:22:12",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721331779_4fxh",
+      "timestamp": "14:22:11",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721331137_toux",
+      "timestamp": "14:22:11",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791721328528_0eql",
+      "timestamp": "14:22:08",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721327282_3q09",
+      "timestamp": "14:22:07",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721326443_801m",
+      "timestamp": "14:22:06",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721324357_j658",
+      "timestamp": "14:22:04",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721323924_sgd5",
+      "timestamp": "14:22:03",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721323501_wjiz",
+      "timestamp": "14:22:03",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721322867_8w99",
+      "timestamp": "14:22:02",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721322052_3tck",
+      "timestamp": "14:22:02",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721321638_vf24",
+      "timestamp": "14:22:01",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721320794_jksg",
+      "timestamp": "14:22:00",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721319541_xz01",
+      "timestamp": "14:21:59",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721318065_tee9",
+      "timestamp": "14:21:58",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721317655_0aap",
+      "timestamp": "14:21:57",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721316417_ecic",
+      "timestamp": "14:21:56",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721316003_srvd",
+      "timestamp": "14:21:56",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721315386_m6op",
+      "timestamp": "14:21:55",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721311847_g6xj",
+      "timestamp": "14:21:51",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791721308266_cjq4",
+      "timestamp": "14:21:48",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791721305137_0t6b",
+      "timestamp": "14:21:45",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721245857_8878",
+      "timestamp": "14:20:45",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721244188_cygl",
+      "timestamp": "14:20:44",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721207491_lel3",
+      "timestamp": "14:20:07",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721192160_uua7",
+      "timestamp": "14:19:52",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721189001_4tzp",
+      "timestamp": "14:19:49",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721172027_ojct",
+      "timestamp": "14:19:32",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791721098063_5bug",
+      "timestamp": "14:18:18",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720983998_na4w",
+      "timestamp": "14:16:23",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720982738_7woj",
+      "timestamp": "14:16:22",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720979828_e0f7",
+      "timestamp": "14:16:19",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720795456_z1od",
+      "timestamp": "14:13:15",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720788328_4bun",
+      "timestamp": "14:13:08",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720710551_57y7",
+      "timestamp": "14:11:50",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720597355_138y",
+      "timestamp": "14:09:57",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720518376_j2oa",
+      "timestamp": "14:08:38",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791720509900_dsvi",
+      "timestamp": "14:08:29",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791720504944_niji",
+      "timestamp": "14:08:24",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791720501838_usu9",
+      "timestamp": "14:08:21",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791720496062_2hv4",
+      "timestamp": "14:08:16",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1791720478695_wopq",
+      "timestamp": "14:07:58",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720268769_mz4d",
+      "timestamp": "14:04:28",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720220585_jowu",
+      "timestamp": "14:03:40",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720217224_lnex",
+      "timestamp": "14:03:37",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720215971_lpwu",
+      "timestamp": "14:03:35",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720215345_p60z",
+      "timestamp": "14:03:35",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791720157762_0sln",
+      "timestamp": "14:02:37",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791719920016_5fye",
+      "timestamp": "13:58:40",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791719907246_vnk1",
+      "timestamp": "13:58:27",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791719654245_owey",
+      "timestamp": "13:54:14",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791719578157_3crr",
+      "timestamp": "13:52:58",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791719013607_leyq",
+      "timestamp": "13:43:33",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791718501367_s04s",
+      "timestamp": "13:35:01",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717538177_b68x",
+      "timestamp": "13:18:58",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717536921_0ron",
+      "timestamp": "13:18:56",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717532726_jy9q",
+      "timestamp": "13:18:52",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717526251_59tn",
+      "timestamp": "13:18:46",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717519122_orxo",
+      "timestamp": "13:18:39",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717517028_loid",
+      "timestamp": "13:18:37",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717515577_eeeq",
+      "timestamp": "13:18:35",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717514117_bjit",
+      "timestamp": "13:18:34",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717513491_5319",
+      "timestamp": "13:18:33",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717513074_b0sy",
+      "timestamp": "13:18:33",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717512242_4wea",
+      "timestamp": "13:18:32",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717511188_nk1b",
+      "timestamp": "13:18:31",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717509723_l0ux",
+      "timestamp": "13:18:29",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717508677_do77",
+      "timestamp": "13:18:28",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1791717508048_ioqj",
+      "timestamp": "13:18:28",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    }
+  ]
+}

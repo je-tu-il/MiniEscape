@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniEscape - Écran Joueur</title>
+  <link rel="stylesheet" href="css/player.css">
+</head>
+<body>
+  <!-- Header Bar -->
+  <header class="top-bar">
+    <div class="header-left">
+      <h1 id="game-title" class="glitch-title">ESCAPE ROOM</h1>
+    </div>
+    <div class="header-right">
+      <button id="audio-toggle" class="header-btn" title="Activer / Désactiver le son">🔊 Son Actif</button>
+    </div>
+  </header>
+
+  <!-- Main Game Container -->
+  <main class="game-container">
+    
+    <!-- Timer Section -->
+    <section class="timer-section">
+      <div id="timer-container" class="timer-box">
+        <div class="timer-label">TEMPS RESTANT</div>
+        <div id="timer-display" class="timer-numbers">60:00</div>
+        <!-- Penalty Notice Banner -->
+        <div id="penalty-notice" class="penalty-banner">-2 MIN</div>
+      </div>
+    </section>
+
+    <!-- Digicode Input Section -->
+    <section class="code-section">
+      <div class="code-panel">
+        <div class="code-display-container">
+          <div class="code-prompt-label">SAISIR LE CODE D'ACCÈS</div>
+          <div id="code-display" class="code-slots">
+            <!-- Dynamic Slots -->
+          </div>
+        </div>
+
+        <!-- Keypad -->
+        <div id="keypad" class="keypad-grid">
+          <button class="key-btn" data-val="1">1</button>
+          <button class="key-btn" data-val="2">2</button>
+          <button class="key-btn" data-val="3">3</button>
+
+          <button class="key-btn" data-val="4">4</button>
+          <button class="key-btn" data-val="5">5</button>
+          <button class="key-btn" data-val="6">6</button>
+
+          <button class="key-btn" data-val="7">7</button>
+          <button class="key-btn" data-val="8">8</button>
+          <button class="key-btn" data-val="9">9</button>
+
+          <button class="key-btn key-action key-backspace" data-action="backspace" title="Effacer le dernier chiffre">⌫</button>
+          <button class="key-btn" data-val="0">0</button>
+          <button class="key-btn key-action key-validate" data-action="validate" title="Valider le code">✓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Actions / Historique Button -->
+    <footer class="bottom-bar">
+      <button id="history-btn" class="history-drawer-btn">
+        <span class="icon">📜</span> HISTORIQUE (<span id="history-count">0</span>)
+      </button>
+    </footer>
+  </main>
+
+  <!-- MODAL: Reward Unlocked (Text, Image, Both) -->
+  <div id="reward-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="modal-badge-success">ACCÈS AUTORISÉ</span>
+        <h2 id="reward-title">Code Déverrouillé !</h2>
+      </div>
+      <div class="modal-body">
+        <div id="reward-text" class="reward-text-box"></div>
+        <div class="reward-image-box">
+          <img id="reward-image" src="" alt="Indice débloqué" class="reward-img" />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="reward-close-btn" class="modal-btn-confirm">CONTINUER LA MISSION</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Historique des codes & résultats -->
+  <div id="history-modal" class="modal-overlay">
+    <div class="modal-card history-card">
+      <div class="modal-header">
+        <span class="modal-badge-info">JOURNAL DE BORD</span>
+        <h2>Historique des Tentatives</h2>
+      </div>
+      <div id="history-list" class="history-list-scroll">
+        <!-- Rendered by player.js -->
+      </div>
+      <div class="modal-footer">
+        <button id="history-close-btn" class="modal-btn-neutral">FERMER</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: VICTORY -->
+  <div id="victory-modal" class="modal-overlay fixed-overlay">
+    <div class="modal-card celebration-card">
+      <div class="celebration-icon">🏆</div>
+      <h1 class="victory-title">MISSION ACCOMPLIE !</h1>
+      <p class="victory-subtitle">Félicitations, tous les codes ont été déverrouillés avec succès !</p>
+      <div class="victory-actions">
+        <button onclick="window.location.reload()" class="modal-btn-confirm">REJOUER</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: GAME OVER -->
+  <div id="gameover-modal" class="modal-overlay fixed-overlay">
+    <div class="modal-card gameover-card">
+      <div class="gameover-icon">⚠️</div>
+      <h1 class="gameover-title">TEMPS ÉCOULÉ</h1>
+      <p class="gameover-subtitle">La minuterie a expiré. Vous êtes restés piégés dans la salle !</p>
+    </div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/player.js"></script>
+</body>
+</html>

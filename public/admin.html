@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniEscape - Panneau Administrateur</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <!-- Header Bar -->
+  <header class="admin-header">
+    <div class="header-branding">
+      <span class="badge-role">GAME MASTER</span>
+      <h1>MiniEscape - Panneau d'Administration</h1>
+    </div>
+    <div class="header-controls">
+      <span id="conn-badge" class="badge-status disconnected">Connexion...</span>
+      <a href="index.html" target="_blank" class="btn btn-secondary">🖥️ Ouvrir Écran Joueur</a>
+      <button id="btn-reset-game" class="btn btn-danger">↺ Réinitialiser la Partie</button>
+    </div>
+  </header>
+
+  <!-- Network Info Bar -->
+  <div class="network-bar">
+    <div class="network-info">
+      <span class="network-icon">🌐</span>
+      <span><strong>Accès réseau local :</strong> Pour afficher le jeu sur une tablette ou un 2ème écran, ouvrez : </span>
+      <code id="network-ip-display">http://localhost:3000</code>
+      <button id="btn-copy-ip" class="btn-xs" title="Copier le lien">Copier</button>
+    </div>
+  </div>
+
+  <!-- Main Grid Layout -->
+  <main class="admin-grid">
+
+    <!-- Left Column: Timer & Global Settings -->
+    <div class="grid-col left-col">
+      
+      <!-- Card: Timer Control -->
+      <section class="card timer-card">
+        <h2 class="card-title">⏱️ Contrôle du Chronomètre</h2>
+        <div class="timer-display-box">
+          <div id="admin-timer" class="timer-time">60:00</div>
+          <div id="admin-timer-status" class="timer-state">EN PAUSE</div>
+        </div>
+
+        <div class="timer-actions">
+          <button id="btn-timer-toggle" class="btn btn-primary btn-lg">▶ DÉMARRER</button>
+          <button id="btn-timer-reset" class="btn btn-outline">↺ Réinitialiser</button>
+        </div>
+
+        <div class="timer-adjust-group">
+          <span class="sub-label">Ajustement rapide :</span>
+          <div class="btn-group">
+            <button class="btn btn-sm" data-adjust="60">+1 min</button>
+            <button class="btn btn-sm" data-adjust="300">+5 min</button>
+            <button class="btn btn-sm btn-warn" data-adjust="-60">-1 min</button>
+            <button class="btn btn-sm btn-warn" data-adjust="-300">-5 min</button>
+          </div>
+        </div>
+
+        <div class="timer-config-row">
+          <label for="initial-duration">Durée initiale de la partie :</label>
+          <div class="input-inline">
+            <input type="number" id="initial-duration" min="1" max="300" value="60">
+            <span>minutes</span>
+            <button id="btn-apply-duration" class="btn btn-sm btn-outline">Appliquer</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Card: General Game Settings -->
+      <section class="card settings-card">
+        <h2 class="card-title">⚙️ Options de la Partie</h2>
+        
+        <form id="settings-form">
+          <div class="form-group">
+            <label for="game-title-input">
+              <strong>Nom de l'Escape Game (affiché en haut de l'écran joueur) :</strong>
+              <span class="help-text">Ce titre apparaît en grand au sommet de l'écran des joueurs</span>
+            </label>
+            <div style="display: flex; gap: 8px;">
+              <input type="text" id="game-title-input" class="form-control" value="ESCAPE ROOM" placeholder="Ex: Mission Bunker, Le Manoir Hanté...">
+              <button type="button" id="btn-save-title" class="btn btn-sm btn-outline" style="white-space: nowrap;">Appliquer</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="penalty-input">
+              <strong>Pénalité par code faux :</strong>
+              <span class="help-text">Temps retiré instantanément au chrono lors d'une erreur</span>
+            </label>
+            <div class="input-inline">
+              <input type="number" id="penalty-input" min="0" max="60" value="2" class="form-control">
+              <span>minute(s)</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="sequential-toggle">
+              <span class="custom-check"></span>
+              <div class="checkbox-text">
+                <strong>Imposer l'ordre des codes (séquentiel)</strong>
+                <span class="help-text">Les joueurs doivent résoudre le code #1 avant le #2. Tenter un code hors séquence compte comme faux.</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="digits-count-select">Cases affichées sur le digicode joueur :</label>
+            <select id="digits-count-select" class="form-control">
+              <option value="4">4 chiffres (Standard)</option>
+              <option value="5">5 chiffres</option>
+              <option value="6">6 chiffres</option>
+              <option value="8">8 chiffres</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Enregistrer les Options</button>
+        </form>
+      </section>
+
+    </div>
+
+    <!-- Right Column: Codes Management & Live Logs -->
+    <div class="grid-col right-col">
+      
+      <!-- Card: Codes List -->
+      <section class="card codes-card">
+        <div class="card-header-flex">
+          <div>
+            <h2 class="card-title">🔑 Codes & Énigmes (<span id="codes-count">0</span>)</h2>
+            <p class="card-subtitle">Gérez les codes, leurs récompenses (texte/image) et l'option vocale discrète.</p>
+          </div>
+          <button id="btn-open-add-code" class="btn btn-success">+ Ajouter un Code</button>
+        </div>
+
+        <div id="codes-list-container" class="codes-list">
+          <!-- Rendered dynamically -->
+        </div>
+      </section>
+
+      <!-- Card: Voice Recognition Monitor & Diagnostic -->
+      <section class="card voice-monitor-card">
+        <div class="card-header-flex">
+          <div>
+            <h2 class="card-title">🎙️ État de la Détection Vocale</h2>
+            <p class="card-subtitle">Double écoute : Moteur Windows local (100% hors ligne) + Navigateur.</p>
+          </div>
+          <button id="btn-test-mic" class="btn btn-sm btn-purple">🔊 Tester mon Micro</button>
+        </div>
+
+        <div class="voice-status-grid">
+          <div class="voice-status-item">
+            <span class="voice-status-label">Moteur vocal Windows PC :</span>
+            <span id="windows-mic-status" class="badge badge-green">Actif (Micro PC en écoute)</span>
+          </div>
+          <div class="voice-status-item">
+            <span class="voice-status-label">Dernière voix détectée :</span>
+            <strong id="voice-last-heard-display" class="voice-heard-highlight">En attente de voix...</strong>
+          </div>
+        </div>
+
+        <!-- Mic Level VU-meter -->
+        <div id="mic-vu-container" class="mic-vu-container" style="display: none;">
+          <span class="sub-label">Niveau d'entrée sonore du micro (parlez pour tester) :</span>
+          <div class="vu-meter-bar">
+            <div id="vu-meter-fill" class="vu-meter-fill"></div>
+          </div>
+          <span id="vu-meter-text" class="vu-meter-text">Micro actif, dites un mot (ex: eureka)...</span>
+        </div>
+      </section>
+
+      <!-- Card: Live Event Logs -->
+      <section class="card logs-card">
+        <div class="card-header-flex">
+          <div>
+            <h2 class="card-title">📜 Journal d'Activité en Direct</h2>
+            <div id="mic-live-banner" class="mic-live-banner">
+              <span class="mic-icon">🎙️</span>
+              <span class="mic-label">Dernière voix captée :</span>
+              <span id="mic-last-transcript" class="mic-text">En attente de voix...</span>
+            </div>
+          </div>
+          <button id="btn-clear-logs" class="btn-xs">Effacer</button>
+        </div>
+        <div id="admin-logs-list" class="logs-scroll-area">
+          <!-- Logs stream -->
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- MODAL: Add / Edit Code -->
+  <div id="code-modal" class="modal-backdrop">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="code-modal-title">Ajouter un Nouveau Code</h3>
+        <button id="btn-close-code-modal" class="close-btn">&times;</button>
+      </div>
+
+      <form id="code-form">
+        <input type="hidden" id="edit-code-id" value="">
+
+        <div class="modal-body">
+          
+          <div class="form-group">
+            <label for="code-name">Nom / Indice de l'énigme :</label>
+            <input type="text" id="code-name" class="form-control" placeholder="Ex: Le Coffre aux Trésors" required>
+          </div>
+
+          <div class="form-group">
+            <label for="code-val">
+              <strong>Code Secret / Mot de passe :</strong>
+              <span class="help-text">Chiffres ou mot (insensible à la casse)</span>
+            </label>
+            <input type="text" id="code-val" class="form-control font-mono" placeholder="Ex: 4821 ou eureka" required>
+          </div>
+
+          <!-- Validation Mode Selector -->
+          <div class="form-group">
+            <label><strong>Mode de validation du code :</strong></label>
+            <div class="reward-type-selector">
+              <label class="radio-chip">
+                <input type="radio" name="codeVoiceMode" value="none" checked>
+                <span>⌨️ Clavier seul<br><small style="color:var(--text-muted);">Micro inactif (par défaut)</small></span>
+              </label>
+              <label class="radio-chip">
+                <input type="radio" name="codeVoiceMode" value="voice_only">
+                <span style="border-color:var(--accent-purple);">🎙️ Vocal seul<br><small style="color:var(--text-muted);">Taper ne fait rien (discret)</small></span>
+              </label>
+              <label class="radio-chip">
+                <input type="radio" name="codeVoiceMode" value="both">
+                <span>⌨️+🎙️ Clavier & Voix<br><small style="color:var(--text-muted);">Les 2 fonctionnent</small></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Reward Type -->
+          <div class="form-group">
+            <label>Contenu affiché lors du bon code :</label>
+            <div class="reward-type-selector">
+              <label class="radio-chip">
+                <input type="radio" name="rewardType" value="text" checked>
+                <span>📝 Texte seul</span>
+              </label>
+              <label class="radio-chip">
+                <input type="radio" name="rewardType" value="image">
+                <span>🖼️ Image seule</span>
+              </label>
+              <label class="radio-chip">
+                <input type="radio" name="rewardType" value="both">
+                <span>📝+🖼️ Les 2 (Texte & Image)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Reward Text -->
+          <div id="reward-text-group" class="form-group">
+            <label for="reward-text-input">Message / Indice texte de récompense :</label>
+            <textarea id="reward-text-input" class="form-control" rows="3" placeholder="Ex: Bravo ! Vous avez trouvé la clé sous le bureau."></textarea>
+          </div>
+
+          <!-- Reward Image Upload -->
+          <div id="reward-image-group" class="form-group">
+            <label>Image de récompense :</label>
+            <div class="image-upload-wrapper">
+              <input type="file" id="reward-image-file" accept="image/*" class="file-input">
+              <input type="hidden" id="reward-image-url" value="">
+              
+              <div id="image-preview-container" class="image-preview-box">
+                <img id="image-preview" src="" alt="Aperçu" style="display: none;">
+                <span id="image-placeholder">Aucune image sélectionnée</span>
+              </div>
+              <button type="button" id="btn-remove-image" class="btn-xs btn-warn" style="display: none;">Supprimer l'image</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="btn-cancel-code" class="btn btn-secondary">Annuler</button>
+          <button type="submit" class="btn btn-success">Enregistrer le Code</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
