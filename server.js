@@ -11,6 +11,7 @@ const server = http.createServer(app);
 const wss = new WebSocket.Server({ server });
 
 const PORT = process.env.PORT || 3000;
+const HOST = process.env.MINIESCAPE_HOST || '0.0.0.0';
 const DATA_FILE = path.join(__dirname, 'data', 'game-state.json');
 const UPLOADS_DIR = path.join(__dirname, 'public', 'uploads');
 
@@ -826,11 +827,12 @@ process.on('exit', () => {
 });
 
 // Start Server
-server.listen(PORT, '0.0.0.0', () => {
+server.listen(PORT, HOST, () => {
+  const port = server.address().port;
   console.log(`===============================================`);
   console.log(` MiniEscape Server démarré avec succès !`);
-  console.log(` Écran Joueur : http://localhost:${PORT}`);
-  console.log(` Écran Admin  : http://localhost:${PORT}/admin.html`);
+  console.log(` Écran Joueur : http://localhost:${port}`);
+  console.log(` Écran Admin  : http://localhost:${port}/admin.html`);
   console.log(`===============================================`);
   startNativeVoiceListener();
 });
