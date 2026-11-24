@@ -11,7 +11,9 @@ test('the server opens the player and admin screens and returns the initial game
     const fixture = await mkdtemp(path.join(tmpdir(), 'miniescape-'));
     let server;
     try {
-        await cp(path.join(root, 'server.js'), path.join(fixture, 'server.js'));
+        for (const module of ['server.js', 'state-storage.js']) {
+            await cp(path.join(root, module), path.join(fixture, module));
+        }
         for (const page of ['index.html', 'admin.html']) {
             await cp(path.join(root, 'public', page), path.join(fixture, 'public', page));
         }

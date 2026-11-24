@@ -5,6 +5,7 @@ const path = require('path');
 const fs = require('fs');
 const os = require('os');
 const multer = require('multer');
+const { readGameState, writeGameState } = require('./state-storage');
 
 const app = express();
 const server = http.createServer(app);
@@ -101,33 +102,11 @@ const defaultState = {
 };
 
 // State storage
-let gameState = loadGameState();
-
-function loadGameState() {
-  try {
-    if (fs.existsSync(DATA_FILE)) {
-      const raw = fs.readFileSync(DATA_FILE, 'utf8');
-      const loaded = JSON.parse(raw);
-      const state = { ...defaultState, ...loaded };
-      if (!state.attempts) state.attempts = [];
-      if (Array.isArray(state.codes)) {
-        state.codes.forEach(c => {
-          if (!c.voiceMode) {
-            c.voiceMode = c.isVoiceOnly ? 'voice_only' : 'none';
-          }
-        });
-      }
-      return state;
-    }
-  } catch (err) {
-    console.error('Erreur chargement game-state:', err);
-  }
-  return JSON.parse(JSON.stringify(defaultState));
-}
+let gameState = readGameState(DATA_FILE, defaultState);
 
 function saveGameState() {
   try {
-    fs.writeFileSync(DATA_FILE, JSON.stringify(gameState, null, 2), 'utf8');
+    writeGameState(DATA_FILE, gameState);
   } catch (err) {
     console.error('Erreur sauvegarde game-state:', err);
   }
@@ -214,8 +193,9 @@ function pauseTimer() {
 
 function resetTimer(newMinutes = null) {
   pauseTimer();
-  if (newMinutes !== null && !isNaN(newMinutes)) {
-    gameState.initialDurationMinutes = Number(newMinutes);
+  const duration = Number(newMinutes);
+  if (Number.isFinite(duration) && duration > 0) {
+    gameState.initialDurationMinutes = duration;
   }
   gameState.timeRemaining = gameState.initialDurationMinutes * 60;
   gameState.isFinished = false;
@@ -226,6 +206,7 @@ function resetTimer(newMinutes = null) {
 }
 
 function adjustTime(secondsToAdd) {
+  if (!Number.isFinite(secondsToAdd)) return;
   gameState.timeRemaining = Math.max(0, gameState.timeRemaining + secondsToAdd);
   const minutes = Math.round(secondsToAdd / 60);
   const sign = minutes > 0 ? `+${minutes}` : `${minutes}`;
