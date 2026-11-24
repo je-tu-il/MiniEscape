@@ -765,3 +765,23 @@ body {
     font-size: 1.4rem;
   }
 }
+
+/* Player station */
+.timer-numbers { font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.timer-box, .code-panel { border-radius: 18px; }
+.code-slots { max-width: 100%; }
+.code-slot { min-width: 0; }
+.keypad-grid { gap: 10px; }
+.key-btn { min-height: 52px; border-radius: 12px; }
+.header-btn:focus-visible, .key-btn:focus-visible, .clues-drawer-btn:focus-visible, .history-drawer-btn:focus-visible {
+  outline: 2px solid #9cf5dc; outline-offset: 4px;
+}
+@media (max-width: 420px) {
+  .top-bar, .bottom-bar { flex-wrap: wrap; gap: 8px; }
+  .header-left { min-width: 0; }
+  .glitch-title { overflow-wrap: anywhere; }
+  .timer-numbers { font-size: clamp(2.55rem, 13vw, 4rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glitch-title, .timer-box, .code-panel, .key-btn { animation: none !important; transition: none !important; }
+}

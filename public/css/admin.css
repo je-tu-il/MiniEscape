@@ -893,3 +893,22 @@ body {
   font-weight: 600;
   color: var(--text-muted);
 }
+
+/* Game master console */
+.admin-grid { gap: 16px; }
+.grid-col, .code-row-info { min-width: 0; }
+.timer-time { font-variant-numeric: tabular-nums; letter-spacing: -.045em; }
+.card { border-radius: 16px; }
+.card-title { line-height: 1.25; letter-spacing: -.02em; }
+.timer-actions, .timer-adjust-group, .code-row-actions { flex-wrap: wrap; }
+.form-control { min-height: 42px; }
+.header-controls, .network-info { flex-wrap: wrap; }
+:where(button, input, select, textarea):focus-visible { outline: 2px solid #a0e6ff; outline-offset: 3px; }
+@media (max-width: 560px) {
+  .admin-header { flex-wrap: wrap; gap: 10px; }
+  .header-controls { justify-content: flex-start; }
+  .timer-actions .btn { flex: 1 1 100px; min-height: 44px; }
+  .code-row-main { align-items: flex-start; }
+  .code-name-text, .detail-text-snippet { overflow-wrap: anywhere; }
+  .modal-footer { flex-wrap: wrap; }
+}

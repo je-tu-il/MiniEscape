@@ -1,33 +1,19 @@
-name: CI/CD Pipeline — MiniEscape
+name: Tests - MiniEscape
 
-on:
-  push:
-    branches: [ main, master, dev ]
-  pull_request:
-    branches: [ main, master ]
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
 
 jobs:
-  audit-and-test:
+  test:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
-
-      - name: Security Scan
-        run: |
-          echo "Running dependency & secret audit..."
-
-      - name: Run Tests & Verification
-        run: |
-          echo "Executing automated test suite..."
-
-  build-and-package:
-    needs: audit-and-test
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
-
-      - name: Docker Build Check
-        run: |
-          docker build . -t miniescape:latest || true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
