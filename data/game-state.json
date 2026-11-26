@@ -1,7 +1,7 @@
 {
   "gameTitle": "ESCAPE ROOM",
   "initialDurationMinutes": 60,
-  "timeRemaining": 3360,
+  "timeRemaining": 3120,
   "isRunning": false,
   "penaltyMinutes": 2,
   "sequentialOrder": false,
@@ -48,6 +48,22 @@
   ],
   "attempts": [
     {
+      "id": "1795717504495_n4x9",
+      "timestamp": "19:25:04",
+      "code": "5698",
+      "success": false,
+      "statusText": "Code erroné (-2 min)",
+      "penaltyMinutes": 2
+    },
+    {
+      "id": "1795717499655_lum5",
+      "timestamp": "19:24:59",
+      "code": "1234",
+      "success": false,
+      "statusText": "Code erroné (-2 min)",
+      "penaltyMinutes": 2
+    },
+    {
       "id": "1791638957365_j6ca",
       "timestamp": "15:29:17",
       "code": "🎤 eureka",
@@ -77,6 +93,108 @@
     }
   ],
   "logs": [
+    {
+      "id": "1795717506376_kcjo",
+      "timestamp": "19:25:06",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717505117_yk01",
+      "timestamp": "19:25:05",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717504498_ctpn",
+      "timestamp": "19:25:04",
+      "type": "danger",
+      "message": "Code erroné saisi : \"5698\" -> Pénalité de -2 minute(s) !"
+    },
+    {
+      "id": "1795717501778_unsk",
+      "timestamp": "19:25:01",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717501146_q2fh",
+      "timestamp": "19:25:01",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1795717500297_wbsy",
+      "timestamp": "19:25:00",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717499657_4n4j",
+      "timestamp": "19:24:59",
+      "type": "danger",
+      "message": "Code erroné saisi : \"1234\" -> Pénalité de -2 minute(s) !"
+    },
+    {
+      "id": "1795717499038_uyg8",
+      "timestamp": "19:24:59",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1795717498196_ijw0",
+      "timestamp": "19:24:58",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1795717497332_xaxl",
+      "timestamp": "19:24:57",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1795717495636_m4l1",
+      "timestamp": "19:24:55",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717495217_m2w0",
+      "timestamp": "19:24:55",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1795717494171_3lk1",
+      "timestamp": "19:24:54",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717493556_w3zw",
+      "timestamp": "19:24:53",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717492289_bkiq",
+      "timestamp": "19:24:52",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eureka\""
+    },
+    {
+      "id": "1795717489760_u8xb",
+      "timestamp": "19:24:49",
+      "type": "info",
+      "message": "🎤 [Voix entendue] \"eurÃªka\""
+    },
+    {
+      "id": "1795717484479_pt65",
+      "timestamp": "19:24:44",
+      "type": "info",
+      "message": "🎙️ Moteur vocal Windows connecté et en écoute (hors ligne, haute fidélité)."
+    },
     {
       "id": "1791721413690_1yrd",
       "timestamp": "14:23:33",
@@ -572,108 +690,6 @@
     {
       "id": "1791719578157_3crr",
       "timestamp": "13:52:58",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791719013607_leyq",
-      "timestamp": "13:43:33",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791718501367_s04s",
-      "timestamp": "13:35:01",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717538177_b68x",
-      "timestamp": "13:18:58",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717536921_0ron",
-      "timestamp": "13:18:56",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717532726_jy9q",
-      "timestamp": "13:18:52",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717526251_59tn",
-      "timestamp": "13:18:46",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717519122_orxo",
-      "timestamp": "13:18:39",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717517028_loid",
-      "timestamp": "13:18:37",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717515577_eeeq",
-      "timestamp": "13:18:35",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717514117_bjit",
-      "timestamp": "13:18:34",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717513491_5319",
-      "timestamp": "13:18:33",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717513074_b0sy",
-      "timestamp": "13:18:33",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717512242_4wea",
-      "timestamp": "13:18:32",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717511188_nk1b",
-      "timestamp": "13:18:31",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717509723_l0ux",
-      "timestamp": "13:18:29",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717508677_do77",
-      "timestamp": "13:18:28",
-      "type": "info",
-      "message": "🎤 [Voix entendue] \"eureka\""
-    },
-    {
-      "id": "1791717508048_ioqj",
-      "timestamp": "13:18:28",
       "type": "info",
       "message": "🎤 [Voix entendue] \"eureka\""
     }
